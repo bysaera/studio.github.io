@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>By Saera Studio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- CSS externe -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1 class="logo">By Saera Studio</h1>
+        <nav class="nav">
+            <a href="#about">Studio</a>
+            <a href="#gallery">Inspirations</a>
+            <a href="#booking">Rendez-vous</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>L’élégance commence par vos cheveux</h2>
+            <p>Salon de coiffure & beauté – expertise, douceur et style</p>
+            <a href="#booking" class="btn">Prendre rendez-vous</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-title">Le Studio</h2>
+        <p class="section-text">
+            By Saera Studio est un espace dédié à la beauté et à l’élégance.
+            Chaque prestation est pensée pour sublimer votre style et révéler votre personnalité.
+        </p>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery">
+        <h2 class="section-title">Inspirations</h2>
+
+        <div class="categories">
+            <h3>Chignons</h3>
+            <div class="gallery-grid">
+                <div class="card">
+                    <img src="" alt="Chignon élégant">
+                    <p>Chignon bas romantique pour événement</p>
+                </div>
+            </div>
+
+            <h3>Coupes</h3>
+            <div class="gallery-grid">
+                <div class="card">
+                    <img src="" alt="Coupe moderne">
+                    <p>Coupe moderne avec mouvement naturel</p>
+                </div>
+            </div>
+
+            <h3>Couleurs & Ombré Hair</h3>
+            <div class="gallery-grid">
+                <div class="card">
+                    <img src="" alt="Ombré hair">
+                    <p>Ombré hair doux aux reflets chauds</p>
+                </div>
+            </div>
+
+            <h3>Lissages</h3>
+            <div class="gallery-grid">
+                <div class="card">
+                    <img src="" alt="Lissage">
+                    <p>Lissage brillant et naturel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="section booking">
+        <h2 class="section-title">Prendre rendez-vous</h2>
+       <form 
+  class="booking-form"
+  action="https://formspree.io/f/mykgawpb"
+  method="POST"
+>
+    <input type="hidden" name="statut" value="Demande en attente">
+
+    <input type="text" name="nom" placeholder="Nom & Prénom" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="telephone" placeholder="Téléphone" required>
+
+    <select name="prestation" required>
+        <option value="">Prestation</option>
+        <option>Chignon</option>
+        <option>Coupe</option>
+        <option>Couleur / Ombré Hair</option>
+        <option>Lissage</option>
+    </select>
+
+    <input type="date" name="date" required>
+    <input type="time" name="heure" required>
+
+    <button type="submit" class="btn">Envoyer la demande</button>
+</form>
+        <p class="note">* La demande de rendez-vous vous sera envoyée directement.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contact" class="footer">
+        <h2 class="logo">By Saera Studio</h2>
+        <p>📍 Votre adresse ici</p>
+        <p>📞 06 00 00 00 00</p>
+        <p>📧 contact@bysaerastudio.fr</p>
+        <p class="copyright">© 2025 By Saera Studio</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GLOBAL */
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #f8f5f1;
+    color: #3e3e3e;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #fffaf4;
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+}
+
+.nav a {
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(248,245,241,0.8), rgba(248,245,241,0.8)),
+                url('images/hero.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+.btn {
+    background-color: #d6c6b8;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #c1ad9e;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.section-text {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* GALLERY */
+.gallery h3 {
+    margin: 50px 0 20px;
+    font-size: 28px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* BOOKING */
+.booking {
+    background-color: #fffaf4;
+}
+
+.booking-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.note {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #e9dfd6;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer p {
+    margin-top: 10px;
+    font-size: 14px;
+}
